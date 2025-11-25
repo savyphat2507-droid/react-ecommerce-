@@ -17,7 +17,7 @@ function Home() {
    },[])
   return (
     <div>
-         <div  className="bg-[url('./heroimage.jpg')] bg-[32%_center]  lg:bg-top bg-cover bg-no-repeat flex items-center h-screen px-4 lg:px-40">
+           <div className="bg-[url('/heroimage.jpg')] bg-[32%_center] lg:bg-top bg-cover bg-no-repeat flex items-center h-screen px-4 lg:px-40">
              <div>
                 <h2 className="text-xl font-bold">New Collection</h2>
                 <h1 className="text-4xl lg:text-7xl font-bold mb-2">Luxy Without <br/>Labels</h1>
